@@ -1,0 +1,695 @@
+{
+ "categories": [
+  [
+   "hand",
+   "هاند باج",
+   1
+  ],
+  [
+   "shoulder",
+   "شولدر باج",
+   2
+  ],
+  [
+   "cross",
+   "كروس باج",
+   3
+  ],
+  [
+   "clutch",
+   "كلاتش وسهرة",
+   4
+  ],
+  [
+   "backpack",
+   "شنط ضهر",
+   5
+  ]
+ ],
+ "products": [
+  {
+   "sku": "PB-04",
+   "slug": "satchel-classic",
+   "name": "شنطة يد ساتشل كلاسيك",
+   "category": "hand",
+   "supplier": "Pearl Bags",
+   "supplier_code": "satchel-classic",
+   "supplier_price": 2549,
+   "price": 2599,
+   "description": "ساتشل بقصة كلاسيكية وإيد علوية ثابتة، وحزام كتف يتشال. بيجي معاها إيشارب حرير وإكسسوار معدن ذهبي بيدّوها لمسة راقية. قفلة سوستة وجيب رئيسي واسع.",
+   "dimensions": "مقاس متوسط",
+   "material": "جلد",
+   "featured": true,
+   "colors": [
+    {
+     "name": "أسود",
+     "hex": "#151515",
+     "stock": 10,
+     "images": [
+      "pb4-c0.webp",
+      "pb4-g0.webp",
+      "pb4-g1.webp",
+      "pb4-g2.webp",
+      "pb4-g3.webp"
+     ]
+    },
+    {
+     "name": "بني",
+     "hex": "#5C3A24",
+     "stock": 10,
+     "images": [
+      "pb4-c1.webp"
+     ]
+    }
+   ]
+  },
+  {
+   "sku": "PB-06",
+   "slug": "chic-plain-handbag",
+   "name": "شنطة يد شيك سادة",
+   "category": "hand",
+   "supplier": "Pearl Bags",
+   "supplier_code": "chic-plain-handbag",
+   "supplier_price": 2199,
+   "price": 2249,
+   "description": "شنطة يد واسعة بتصميم سادة ناعم وخطوط بسيطة. مفتوحة من فوق لسهولة الاستخدام، ومناسبة للشغل واليوم الطويل.",
+   "dimensions": "42 × 41 × 14 سم",
+   "material": "جلد",
+   "featured": true,
+   "colors": [
+    {
+     "name": "أسود",
+     "hex": "#151515",
+     "stock": 10,
+     "images": [
+      "pb6-c0.webp",
+      "pb6-g0.webp",
+      "pb6-g1.webp",
+      "pb6-g2.webp",
+      "pb6-g3.webp"
+     ]
+    },
+    {
+     "name": "نبيتي",
+     "hex": "#5E1A24",
+     "stock": 10,
+     "images": [
+      "pb6-c1.webp"
+     ]
+    }
+   ]
+  },
+  {
+   "sku": "PB-08",
+   "slug": "hobo-leather",
+   "name": "شنطة هوبو جلد",
+   "category": "hand",
+   "supplier": "Pearl Bags",
+   "supplier_code": "hobo-leather",
+   "supplier_price": 1749,
+   "price": 1799,
+   "description": "شنطة هوبو بقصة هلالية ناعمة وإيد معدن مميزة. خفيفة على الإيد، وبتقفل بسوستة.",
+   "dimensions": "39 × 32 سم",
+   "material": "جلد",
+   "featured": false,
+   "colors": [
+    {
+     "name": "أسود",
+     "hex": "#151515",
+     "stock": 10,
+     "images": [
+      "pb8-c0.webp",
+      "pb8-g0.webp",
+      "pb8-g1.webp",
+      "pb8-g2.webp",
+      "pb8-g3.webp"
+     ]
+    },
+    {
+     "name": "بني",
+     "hex": "#5C3A24",
+     "stock": 10,
+     "images": [
+      "pb8-c1.webp"
+     ]
+    },
+    {
+     "name": "نبيتي",
+     "hex": "#5E1A24",
+     "stock": 10,
+     "images": [
+      "pb8-c2.webp"
+     ]
+    }
+   ]
+  },
+  {
+   "sku": "PB-09",
+   "slug": "mesh-leather-tote",
+   "name": "شنطة شبك بإيد جلد",
+   "category": "hand",
+   "supplier": "Pearl Bags",
+   "supplier_code": "mesh-leather-tote",
+   "supplier_price": 2549,
+   "price": 2599,
+   "description": "توت بتصميم شبك عصري مع إيد وتفاصيل جلد. واسعة وتنفع للخروج والسفر، وشكلها مميز من غير ما تبقى زيادة.",
+   "dimensions": "مقاس كبير",
+   "material": "شبك + جلد",
+   "featured": true,
+   "colors": [
+    {
+     "name": "أسود",
+     "hex": "#151515",
+     "stock": 10,
+     "images": [
+      "pb9-c0.webp",
+      "pb9-g0.webp",
+      "pb9-g1.webp",
+      "pb9-g2.webp",
+      "pb9-g3.webp"
+     ]
+    },
+    {
+     "name": "أحمر",
+     "hex": "#A8232C",
+     "stock": 10,
+     "images": [
+      "pb9-c1.webp"
+     ]
+    },
+    {
+     "name": "بيج",
+     "hex": "#DCC8A8",
+     "stock": 10,
+     "images": [
+      "pb9-c2.webp"
+     ]
+    },
+    {
+     "name": "أزرق",
+     "hex": "#6F95BF",
+     "stock": 10,
+     "images": [
+      "pb9-c3.webp"
+     ]
+    }
+   ]
+  },
+  {
+   "sku": "PB-01",
+   "slug": "flap-shoulder",
+   "name": "شنطة كتف بغطا",
+   "category": "shoulder",
+   "supplier": "Pearl Bags",
+   "supplier_code": "flap-shoulder",
+   "supplier_price": 2199,
+   "price": 2249,
+   "description": "شنطة كتف بغطا وإبزيم معدن، بنقشة ناعمة وحزام جلد. تصميم أنيق للنهار والسهرة.",
+   "dimensions": "مقاس متوسط",
+   "material": "",
+   "featured": true,
+   "colors": [
+    {
+     "name": "بني",
+     "hex": "#5C3A24",
+     "stock": 10,
+     "images": [
+      "pb1-c0.webp",
+      "pb1-g0.webp",
+      "pb1-g1.webp",
+      "pb1-g2.webp",
+      "pb1-g3.webp"
+     ]
+    },
+    {
+     "name": "أحمر",
+     "hex": "#A8232C",
+     "stock": 10,
+     "images": [
+      "pb1-c1.webp"
+     ]
+    }
+   ]
+  },
+  {
+   "sku": "PB-17",
+   "slug": "strass-shoulder",
+   "name": "شنطة كتف ستراس",
+   "category": "shoulder",
+   "supplier": "Pearl Bags",
+   "supplier_code": "strass-shoulder",
+   "supplier_price": 1499,
+   "price": 1549,
+   "description": "شنطة كتف مطرزة بالستراس اللامع، بإيد قصيرة مريحة. مثالية للسهرات والمناسبات.",
+   "dimensions": "مقاس صغير",
+   "material": "جلد + ستراس",
+   "featured": false,
+   "colors": [
+    {
+     "name": "أسود",
+     "hex": "#151515",
+     "stock": 10,
+     "images": [
+      "pb17-c0.webp",
+      "pb17-g0.webp",
+      "pb17-g1.webp",
+      "pb17-g2.webp",
+      "pb17-g3.webp"
+     ]
+    },
+    {
+     "name": "فضي",
+     "hex": "#BFC1C4",
+     "stock": 10,
+     "images": [
+      "pb17-c1.webp"
+     ]
+    }
+   ]
+  },
+  {
+   "sku": "PB-18",
+   "slug": "studded-shoulder",
+   "name": "شنطة كتف بالمسامير",
+   "category": "shoulder",
+   "supplier": "Pearl Bags",
+   "supplier_code": "studded-shoulder",
+   "supplier_price": 2199,
+   "price": 2249,
+   "description": "شنطة كتف واسعة مزينة بمسامير معدن صغيرة متوزعة بشكل منتظم. بتجمع بين العملية والشياكة.",
+   "dimensions": "43 × 40 × 11 سم",
+   "material": "جلد",
+   "featured": false,
+   "colors": [
+    {
+     "name": "نبيتي",
+     "hex": "#5E1A24",
+     "stock": 10,
+     "images": [
+      "pb18-c0.webp",
+      "pb18-g0.webp",
+      "pb18-g1.webp",
+      "pb18-g2.webp",
+      "pb18-g3.webp"
+     ]
+    },
+    {
+     "name": "أسود",
+     "hex": "#151515",
+     "stock": 10,
+     "images": [
+      "pb18-c1.webp"
+     ]
+    }
+   ]
+  },
+  {
+   "sku": "PB-19",
+   "slug": "glossy-mini-hobo",
+   "name": "شنطة هوبو ميني لامعة",
+   "category": "shoulder",
+   "supplier": "Pearl Bags",
+   "supplier_code": "glossy-mini-hobo",
+   "supplier_price": 1499,
+   "price": 1549,
+   "description": "هوبو ميني بلمعة ميتاليك وتجاعيد ناعمة، بتقفل بسوستة. قطعة ملفتة تكمل أي لوك سهرة.",
+   "dimensions": "22 × 12 × 10 سم",
+   "material": "جلد ميتاليك",
+   "featured": true,
+   "colors": [
+    {
+     "name": "روز جولد",
+     "hex": "#C99A8A",
+     "stock": 10,
+     "images": [
+      "pb19-c0.webp",
+      "pb19-g0.webp",
+      "pb19-g1.webp",
+      "pb19-g2.webp",
+      "pb19-g3.webp"
+     ]
+    },
+    {
+     "name": "ذهبي",
+     "hex": "#C9A45C",
+     "stock": 10,
+     "images": [
+      "pb19-c1.webp"
+     ]
+    },
+    {
+     "name": "فضي",
+     "hex": "#BFC1C4",
+     "stock": 10,
+     "images": [
+      "pb19-c2.webp"
+     ]
+    }
+   ]
+  },
+  {
+   "sku": "PB-00",
+   "slug": "heart-crossbody",
+   "name": "شنطة كروس قلب",
+   "category": "cross",
+   "supplier": "Pearl Bags",
+   "supplier_code": "heart-crossbody",
+   "supplier_price": 1949,
+   "price": 1999,
+   "description": "شنطة كروس على شكل قلب بحزام رفيع. قطعة رقيقة ومختلفة، بتقفل بسوستة وفيها مساحة للموبايل والضروريات.",
+   "dimensions": "مقاس صغير",
+   "material": "جلد",
+   "featured": true,
+   "colors": [
+    {
+     "name": "أحمر",
+     "hex": "#A8232C",
+     "stock": 10,
+     "images": [
+      "pb0-c0.webp",
+      "pb0-g0.webp",
+      "pb0-g1.webp",
+      "pb0-g2.webp",
+      "pb0-g3.webp"
+     ]
+    },
+    {
+     "name": "أسود",
+     "hex": "#151515",
+     "stock": 10,
+     "images": [
+      "pb0-c1.webp"
+     ]
+    }
+   ]
+  },
+  {
+   "sku": "PB-13",
+   "slug": "leather-crossbody",
+   "name": "شنطة كروس جلد",
+   "category": "cross",
+   "supplier": "Pearl Bags",
+   "supplier_code": "leather-crossbody",
+   "supplier_price": 1999,
+   "price": 2049,
+   "description": "كروس جلد بتصميم عملي وحزام يتظبط طوله. ألوان هادية تمشي مع كل لبس.",
+   "dimensions": "مقاس متوسط",
+   "material": "جلد",
+   "featured": false,
+   "colors": [
+    {
+     "name": "وردي",
+     "hex": "#E3A1A6",
+     "stock": 10,
+     "images": [
+      "pb13-c0.webp",
+      "pb13-g0.webp",
+      "pb13-g1.webp",
+      "pb13-g2.webp",
+      "pb13-g3.webp"
+     ]
+    },
+    {
+     "name": "أزرق",
+     "hex": "#6F95BF",
+     "stock": 10,
+     "images": [
+      "pb13-c1.webp"
+     ]
+    },
+    {
+     "name": "ناتشورال",
+     "hex": "#D8C3A0",
+     "stock": 10,
+     "images": [
+      "pb13-c2.webp"
+     ]
+    },
+    {
+     "name": "أسود",
+     "hex": "#151515",
+     "stock": 10,
+     "images": [
+      "pb13-c3.webp"
+     ]
+    }
+   ]
+  },
+  {
+   "sku": "PB-15",
+   "slug": "plisse-crossbody",
+   "name": "شنطة كروس بليسيه",
+   "category": "cross",
+   "supplier": "Pearl Bags",
+   "supplier_code": "plisse-crossbody",
+   "supplier_price": 1424,
+   "price": 1474,
+   "description": "كروس أسطوانية بتفاصيل بليسيه ناعمة وقفلة سوستة. شكلها ناعم ومختلف عن الشنط التقليدية.",
+   "dimensions": "مقاس صغير",
+   "material": "جلد",
+   "featured": false,
+   "colors": [
+    {
+     "name": "أسود",
+     "hex": "#151515",
+     "stock": 10,
+     "images": [
+      "pb15-c0.webp",
+      "pb15-g0.webp",
+      "pb15-g1.webp",
+      "pb15-g2.webp",
+      "pb15-g3.webp"
+     ]
+    },
+    {
+     "name": "ذهبي",
+     "hex": "#C9A45C",
+     "stock": 10,
+     "images": [
+      "pb15-c1.webp"
+     ]
+    },
+    {
+     "name": "نعناعي",
+     "hex": "#A8D5C2",
+     "stock": 10,
+     "images": [
+      "pb15-c2.webp"
+     ]
+    }
+   ]
+  },
+  {
+   "sku": "PB-16",
+   "slug": "pebbled-crossbody",
+   "name": "شنطة كروس محببة",
+   "category": "cross",
+   "supplier": "Pearl Bags",
+   "supplier_code": "pebbled-crossbody",
+   "supplier_price": 1749,
+   "price": 1799,
+   "description": "كروس بملمس جلد محبب وقصة نص قمر مع حزام رفيع. أنيقة وبسيطة لكل يوم.",
+   "dimensions": "مقاس صغير",
+   "material": "جلد",
+   "featured": false,
+   "colors": [
+    {
+     "name": "أسود",
+     "hex": "#151515",
+     "stock": 10,
+     "images": [
+      "pb16-c0.webp",
+      "pb16-g0.webp",
+      "pb16-g1.webp",
+      "pb16-g2.webp",
+      "pb16-g3.webp"
+     ]
+    },
+    {
+     "name": "كاميل",
+     "hex": "#B98A5A",
+     "stock": 10,
+     "images": [
+      "pb16-c1.webp"
+     ]
+    },
+    {
+     "name": "كورال",
+     "hex": "#E2775C",
+     "stock": 10,
+     "images": [
+      "pb16-c2.webp"
+     ]
+    }
+   ]
+  },
+  {
+   "sku": "PB-03",
+   "slug": "midnight-sparkle-clutch",
+   "name": "كلاتش ميدنايت لامع",
+   "category": "clutch",
+   "supplier": "Pearl Bags",
+   "supplier_code": "midnight-sparkle-clutch",
+   "supplier_price": 2149,
+   "price": 2199,
+   "description": "كلاتش سهرة بشبك معدني مرصع لامع وقفلة مغناطيس. حجمه مثالي للموبايل والروج، وبيدي لمعة راقية لأي فستان.",
+   "dimensions": "20 × 11 × 4 سم",
+   "material": "شبك معدني",
+   "featured": true,
+   "colors": [
+    {
+     "name": "أسود",
+     "hex": "#151515",
+     "stock": 10,
+     "images": [
+      "pb3-c0.webp",
+      "pb3-g0.webp",
+      "pb3-g1.webp",
+      "pb3-g2.webp",
+      "pb3-g3.webp"
+     ]
+    },
+    {
+     "name": "فضي",
+     "hex": "#BFC1C4",
+     "stock": 10,
+     "images": [
+      "pb3-c1.webp"
+     ]
+    },
+    {
+     "name": "ذهبي",
+     "hex": "#C9A45C",
+     "stock": 10,
+     "images": [
+      "pb3-c2.webp"
+     ]
+    }
+   ]
+  },
+  {
+   "sku": "PB-05",
+   "slug": "classic-clutch",
+   "name": "كلاتش كلاسيك",
+   "category": "clutch",
+   "supplier": "Pearl Bags",
+   "supplier_code": "classic-clutch",
+   "supplier_price": 1749,
+   "price": 1799,
+   "description": "كلاتش ظرف بخطوط نظيفة وتفصيلة خياطة مميزة. قطعة كلاسيكية تتشال في الإيد أو بالسلسلة.",
+   "dimensions": "مقاس متوسط",
+   "material": "",
+   "featured": false,
+   "colors": [
+    {
+     "name": "أسود",
+     "hex": "#151515",
+     "stock": 10,
+     "images": [
+      "pb5-c0.webp",
+      "pb5-g0.webp",
+      "pb5-g1.webp",
+      "pb5-g2.webp",
+      "pb5-g3.webp"
+     ]
+    },
+    {
+     "name": "ناتشورال",
+     "hex": "#D8C3A0",
+     "stock": 10,
+     "images": [
+      "pb5-c1.webp"
+     ]
+    },
+    {
+     "name": "ذهبي",
+     "hex": "#C9A45C",
+     "stock": 10,
+     "images": [
+      "pb5-c2.webp"
+     ]
+    }
+   ]
+  },
+  {
+   "sku": "PB-22",
+   "slug": "minaudiere-clutch",
+   "name": "كلاتش مينوديير",
+   "category": "clutch",
+   "supplier": "Pearl Bags",
+   "supplier_code": "minaudiere-clutch",
+   "supplier_price": 1749,
+   "price": 1799,
+   "description": "مينوديير بقفلة معدن ذهبي وتصميم صندوقي أنيق. القطعة اللي بتكمّل لوك الفرح والسهرات.",
+   "dimensions": "مقاس صغير",
+   "material": "",
+   "featured": false,
+   "colors": [
+    {
+     "name": "كاميل",
+     "hex": "#B98A5A",
+     "stock": 10,
+     "images": [
+      "pb22-c0.webp",
+      "pb22-g0.webp",
+      "pb22-g1.webp",
+      "pb22-g2.webp",
+      "pb22-g3.webp"
+     ]
+    },
+    {
+     "name": "أوف وايت",
+     "hex": "#F1ECE2",
+     "stock": 10,
+     "images": [
+      "pb22-c1.webp"
+     ]
+    }
+   ]
+  },
+  {
+   "sku": "PB-11",
+   "slug": "quilted-backpack",
+   "name": "شنطة ضهر جلد كابيتونيه",
+   "category": "backpack",
+   "supplier": "Pearl Bags",
+   "supplier_code": "quilted-backpack",
+   "supplier_price": 2149,
+   "price": 2199,
+   "description": "شنطة ضهر بخياطة كابيتونيه وتفاصيل معدن. عملية للجامعة والسفر من غير ما تتنازلي عن الشياكة.",
+   "dimensions": "28 × 32 × 12 سم",
+   "material": "جلد",
+   "featured": true,
+   "colors": [
+    {
+     "name": "نبيتي",
+     "hex": "#5E1A24",
+     "stock": 10,
+     "images": [
+      "pb11-c0.webp",
+      "pb11-g0.webp",
+      "pb11-g1.webp",
+      "pb11-g2.webp",
+      "pb11-g3.webp"
+     ]
+    },
+    {
+     "name": "بني",
+     "hex": "#5C3A24",
+     "stock": 10,
+     "images": [
+      "pb11-c1.webp"
+     ]
+    },
+    {
+     "name": "أسود",
+     "hex": "#151515",
+     "stock": 10,
+     "images": [
+      "pb11-c2.webp"
+     ]
+    }
+   ]
+  }
+ ]
+}

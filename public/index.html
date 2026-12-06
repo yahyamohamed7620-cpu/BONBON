@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>{{TITLE}}</title>
+  <meta name="description" content="{{DESC}}">
+  <meta name="theme-color" content="#15120F">
+  <link rel="canonical" href="{{URL}}">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="BonBon بون بون">
+  <meta property="og:title" content="{{TITLE}}">
+  <meta property="og:description" content="{{DESC}}">
+  <meta property="og:image" content="{{IMAGE}}">
+  <meta property="og:url" content="{{URL}}">
+  <meta property="og:locale" content="ar_EG">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=El+Messiri:wght@500;600;700&family=Tajawal:wght@400;500;700&family=Cormorant+Garamond:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css?v=5">
+  <script type="application/ld+json">{{JSONLD}}</script>
+</head>
+<body>
+  <a class="skip" href="#main">تخطي للمحتوى</a>
+  <div class="announce" id="announce"></div>
+  <header class="header">
+    <div class="wrap header-in">
+      <button class="icon-btn menu-btn" id="menuBtn" aria-label="القائمة" aria-expanded="false">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10"/></svg>
+      </button>
+      <a href="/" data-link class="logo" aria-label="بون بون — الرئيسية">
+        <span class="logo-en">bonbon</span><span class="logo-ar">بون بون</span>
+      </a>
+      <nav class="nav" id="nav" aria-label="القائمة الرئيسية">
+        <a href="/" data-link>الرئيسية</a>
+        <a href="/shop" data-link>كل الشنط</a>
+        <span id="navCats"></span>
+        <a href="/track" data-link>تتبعي طلبك</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-btn" id="searchBtn" aria-label="بحث">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        </button>
+        <button class="icon-btn cart-btn" id="cartBtn" aria-label="السلة">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8h12l-1 12H7L6 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+          <span class="cart-count" id="cartCount" hidden>0</span>
+        </button>
+      </div>
+    </div>
+    <form class="search-bar wrap" id="searchBar" hidden role="search">
+      <input type="search" name="q" placeholder="دوري على شنطة… كروس، بينك، كلاتش" aria-label="بحث" autocomplete="off">
+      <button class="btn btn-sm">بحث</button>
+    </form>
+  </header>
+
+  <main id="main" tabindex="-1"></main>
+
+  <footer class="footer">
+    <div class="wrap footer-in">
+      <div>
+        <div class="logo logo-footer"><span class="logo-en">bonbon</span><span class="logo-ar">بون بون</span></div>
+        <p class="muted">لون لكل مزاج. شنط حريمي شيك بأسعار حلوة، بتوصلك لحد باب البيت.</p>
+        <div class="social" id="social"></div>
+      </div>
+      <div>
+        <h4>تسوقي</h4>
+        <a href="/shop" data-link>كل الشنط</a>
+        <a href="/shop?sort=new" data-link>وصل حديثاً</a>
+        <a href="/shop?sort=best" data-link>الأكثر طلباً</a>
+      </div>
+      <div>
+        <h4>مساعدة</h4>
+        <a href="/track" data-link>تتبعي طلبك</a>
+        <a href="/page/shipping" data-link>الشحن والتوصيل</a>
+        <a href="/page/returns" data-link>المعاينة والاستلام</a>
+        <a href="/page/contact" data-link>كلمينا</a>
+      </div>
+      <div>
+        <h4>عن بون بون</h4>
+        <a href="/page/about" data-link>حكايتنا</a>
+        <p class="muted small">دفع عند الاستلام • إنستاباي • محافظ إلكترونية</p>
+      </div>
+    </div>
+    <div class="wrap copy small muted">© <span id="year"></span> BonBon. كل الحقوق محفوظة.</div>
+  </footer>
+
+  <div class="overlay" id="overlay" hidden></div>
+  <aside class="drawer" id="cartDrawer" aria-label="سلة المشتريات" aria-hidden="true">
+    <div class="drawer-head">
+      <h3>سلتك</h3>
+      <button class="icon-btn" id="closeCart" aria-label="إغلاق"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+    </div>
+    <div class="drawer-body" id="cartBody"></div>
+    <div class="drawer-foot" id="cartFoot"></div>
+  </aside>
+  <a class="wa-float" id="waFloat" target="_blank" rel="noopener" aria-label="كلمينا واتساب" hidden>
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19l-4 1Z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1.2-1.3-1.8-1-1 .8a4 4 0 0 1-2.4-2.4l.8-1-1-1.8L9 9.5Z"/></svg>
+  </a>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="/js/bag.js?v=5"></script>
+  <script src="/js/api.js?v=5"></script>
+  <script src="/js/app.js?v=5"></script>
+</body>
+</html>

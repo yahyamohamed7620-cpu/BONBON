@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>{{TITLE}}</title>
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=Fredoka:wght@600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/admin.css?v=4">
+</head>
+<body>
+  <div id="login" class="login" hidden>
+    <form id="loginForm" class="login-box">
+      <div class="brand"><span class="logo-en">bonbon</span><span>لوحة التحكم</span></div>
+      <p id="setupNote" class="muted small" hidden>أهلاً! اعمل كلمة سر للوحة التحكم (6 حروف أو أرقام على الأقل). هتقدر تغيّرها بعدين من الإعدادات.</p>
+      <label for="pw" id="pwLabel">كلمة السر</label>
+      <input id="pw" type="password" autocomplete="current-password" required>
+      <div id="pw2Wrap" hidden><label for="pw2">اكتبها تاني للتأكيد</label><input id="pw2" type="password" autocomplete="new-password"></div>
+      <div id="loginErr" class="err"></div>
+      <button class="btn btn-block" id="loginBtn">دخول</button>
+    </form>
+  </div>
+
+  <div id="app" class="app" hidden>
+    <aside class="side">
+      <div class="brand"><span class="logo-en">bonbon</span><span>لوحة التحكم</span></div>
+      <nav id="tabs">
+        <button data-tab="dash" class="on">الرئيسية</button>
+        <button data-tab="orders">الطلبات <span class="pill" id="pendingPill" hidden></span></button>
+        <button data-tab="products">المنتجات</button>
+        <button data-tab="categories">الأقسام</button>
+        <button data-tab="coupons">أكواد الخصم</button>
+        <button data-tab="shipping">أسعار الشحن</button>
+        <button data-tab="settings">الإعدادات</button>
+      </nav>
+      <div class="side-foot">
+        <a href="/" target="_blank" rel="noopener">فتح المتجر ↗</a>
+        <button id="logout" class="link">خروج</button>
+      </div>
+    </aside>
+    <main id="view" class="view"></main>
+  </div>
+
+  <div class="modal-wrap" id="modal" hidden>
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="modal-head"><h2 id="modalTitle"></h2><button class="x" id="modalClose" aria-label="إغلاق">✕</button></div>
+      <div class="modal-body" id="modalBody"></div>
+    </div>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="/js/admin.js?v=4"></script>
+</body>
+</html>
